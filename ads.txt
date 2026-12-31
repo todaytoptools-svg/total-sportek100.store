@@ -1,0 +1,4 @@
+# ads.txt for https://
+total-sportek100-store/
+# Replace or add your authorized digital seller records below (e.g. Google AdSense, Adsterra, Monetag):
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

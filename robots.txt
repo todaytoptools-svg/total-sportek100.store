@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /watch.html
+
+User-agent: Bingbot
+Allow: /
+Disallow: /watch.html
+
+User-agent: msnbot
+Allow: /
+Disallow: /watch.html
+
+Sitemap: https://
+total-sportek100-store/sitemap.xml

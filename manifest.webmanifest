@@ -1,0 +1,17 @@
+{
+  "name": "
+total-sportek100-store — Live Soccer & Sports Schedule",
+  "short_name": "Soccer100",
+  "description": "Clean light-mode live soccer and multi-sport schedule directory covering Premier League, La Liga, Serie A, UEFA Champions League, NFL, NBA, NHL, MLB, MMA, and Boxing.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
